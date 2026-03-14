@@ -1,0 +1,5 @@
+{
+  "name": "BloodLink",
+  "description": "Smart blood donation platform connecting donors and patients with AI-powered matching and eligibility advice.",
+  "requestFramePermissions": ["geolocation"]
+}
